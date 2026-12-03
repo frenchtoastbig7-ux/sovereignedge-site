@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sovereign Edge Inc.</title>
+<meta name="description" content="Sovereign Edge Inc. builds software and tools that run on your own hardware. Home of Waypoint and The Three Warfares.">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:title" content="Sovereign Edge Inc.">
+<meta property="og:description" content="Software and tools that run on your own hardware.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#0A0B0D;--ink2:#111317;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.16);--text:#E9ECEF;--mute:#9BA3AD;--dim:#6A727C;--gold:#C8A96A;
+--display:"SF Pro Display",system-ui,-apple-system,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;--sans:system-ui,-apple-system,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--ink)}
+body{margin:0;background:var(--ink);color:var(--text);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.kicker{font:500 .75rem/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:0}
+.kicker b{color:var(--gold);font-weight:500}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:3.75rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font:600 1.02rem var(--display);letter-spacing:-.01em}
+.brand img{width:24px;height:24px}
+header a.mail{font-size:.875rem;color:var(--mute);text-decoration:none}header a.mail:hover{color:var(--text)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background:
+ radial-gradient(60rem 30rem at 85% -10%,rgba(200,169,106,.16),transparent 60%),
+ repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 96px),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 96px);
+ -webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+.hero .wrap{position:relative;padding-top:clamp(5rem,14vw,10rem);padding-bottom:clamp(4rem,10vw,7rem)}
+h1{font:700 clamp(2.8rem,8vw,6.25rem)/.95 var(--display);letter-spacing:-.045em;margin:1.25rem 0 1.5rem;max-width:13ch}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:clamp(1.1rem,1.8vw,1.3rem);color:var(--mute);max-width:36rem;margin:0}
+section{padding:clamp(4rem,9vw,6.5rem) 0}
+h2{font:700 clamp(1.9rem,4.2vw,3rem)/1.04 var(--display);letter-spacing:-.035em;margin:.75rem 0 2.25rem}
+.projects{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:720px){.projects{grid-template-columns:1fr}}
+.project{display:flex;flex-direction:column;min-height:16rem;padding:1.75rem;border-radius:20px;background:var(--ink2);border:1px solid var(--line);text-decoration:none;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s}
+.project::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--bar)}
+.project:hover{transform:translateY(-4px);border-color:var(--line2)}
+.project h3{font:700 1.8rem/1.05 var(--display);letter-spacing:-.03em;margin:.9rem 0 .5rem}
+.project p{color:var(--mute);margin:0 0 1.5rem;max-width:28rem}
+.project .meta{max-width:none;margin-top:auto;display:flex;justify-content:space-between;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);border-top:1px solid var(--line);padding-top:.9rem}
+.project .meta span:last-child{color:var(--text)}
+.wp{--bar:linear-gradient(90deg,#6EF0C2,#1f5f5b)}.ttw{--bar:linear-gradient(90deg,#C8A96A,#7a1d1d)}
+.principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+@media (max-width:820px){.principles{grid-template-columns:1fr}}
+.principles div{padding:2rem 2rem 2rem 0;border-bottom:1px solid var(--line)}
+.principles h3{font:600 1.3rem/1.2 var(--display);letter-spacing:-.02em;margin:.9rem 0 .5rem}
+.principles p{color:var(--mute);margin:0}
+.next{border:1px solid var(--line);border-radius:20px;padding:clamp(1.75rem,4vw,3rem);background:linear-gradient(135deg,rgba(200,169,106,.08),transparent 55%),var(--ink2)}
+.next h2{margin-bottom:.75rem}.next p{color:var(--mute);margin:0;max-width:34rem}
+footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--dim);font-size:.875rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between}
+footer a{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="icon.svg" alt="">Sovereign Edge Inc.</a><a class="mail" href="mailto:spencer@sovereignedgeinc.com">Contact</a></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<p class="kicker"><b>Sovereign Edge Inc.</b> · Est. 2026</p>
+<h1>Tools that stay <em>in your hands.</em></h1>
+<p class="lead">We build software and tools that run on your own hardware, work without a connection, and do not trade your attention or your data for their keep.</p>
+</div></div>
+
+<section><div class="wrap">
+<p class="kicker">Projects</p>
+<h2>What we make.</h2>
+<div class="projects">
+<a class="project wp" href="https://frenchtoastbig7-ux.github.io/waypoint-site/">
+<p class="kicker">Software · Android</p>
+<h3>Waypoint</h3>
+<p>Free companion guide apps for long single-player games. Offline, ad-free, and careful with spoilers.</p>
+<p class="meta"><span>Free apps</span><span>Visit ↗</span></p>
+</a>
+<a class="project ttw" href="https://www.threewarfares.com">
+<p class="kicker">Publication</p>
+<h3>The Three Warfares</h3>
+<p>Open-source investigations into influence operations, with full sourcing and methods.</p>
+<p class="meta"><span>Newsletter</span><span>Read ↗</span></p>
+</a>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="kicker">How we work</p>
+<h2>Built to be owned.</h2>
+<div class="principles">
+<div><p class="kicker">01</p><h3>Local first</h3><p>What we make runs on your device. A connection is an extra, not a requirement.</p></div>
+<div><p class="kicker">02</p><h3>No ads, no tracking</h3><p>Our products are paid for openly, or free. Never by selling what you do.</p></div>
+<div><p class="kicker">03</p><h3>Plain dealing</h3><p>We say what is finished and what is not, and we keep unofficial work clearly unofficial.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="next"><p class="kicker">In development</p><h2>Something bigger.</h2><p>Our projects fund and inform a larger piece of work. We will say more when it is ready, and not before.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>© 2026 Sovereign Edge Inc., a Wyoming corporation.</p>
+<p><a href="mailto:spencer@sovereignedgeinc.com">spencer@sovereignedgeinc.com</a></p>
+</div></footer>
+</body>
+</html>
